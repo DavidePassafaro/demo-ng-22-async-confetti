@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ng-canvas-confetti": {
+    "ng-async-confetti": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ng-canvas-confetti:build:production"
+              "buildTarget": "ng-async-confetti:build:production"
             },
             "development": {
-              "buildTarget": "ng-canvas-confetti:build:development"
+              "buildTarget": "ng-async-confetti:build:development"
             }
           },
           "defaultConfiguration": "development"
